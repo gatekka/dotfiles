@@ -2,7 +2,8 @@
 
 [config.wallpaper]
 set = true
-command = ""
+command = "awww"
+arguments = ["img", "--transition-type", "fade", "--transition-fps", "60"]
 
 [templates.waybar]
 input_path = './templates/waybar.css'
