@@ -20,7 +20,9 @@
 autoCommit = false
 
 [diff]
+{{ if has "delta" $tools -}}
 pager = "delta"
+{{ end -}}
 exclude = ["externals"]
 
 [data]
