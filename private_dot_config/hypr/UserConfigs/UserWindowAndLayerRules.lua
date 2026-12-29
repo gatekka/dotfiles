@@ -121,43 +121,43 @@ hl.workspace_rule({ workspace = "1", layout = "scrolling" }) -- workspace 1
 ------------------------------------------------------------------------------------------
 -- PLUGINS (hyprpm: hyprexpo, hyprbars). pcall'd so a missing plugin can't abort the file.
 ------------------------------------------------------------------------------------------
-local function configure_plugins()
-	pcall(hl.config, {
-		plugin = {
-			hyprexpo = {
-				workspace_method = "center",
-				columns = 3,
-				skip_empty = false,
-			},
-			hyprbars = {
-				bar_height = 25,
-				bar_color = c.surface_container,
-				bar_buttons_alignment = "left",
-				bar_part_of_window = true,
-				bar_precedence_over_border = false,
-				col = { text = c.primary_fixed },
-				bar_title_enabled = true,
-				bar_text_font = "CodeNewRoman Nerd Font Propo",
-				bar_blur = true,
-				on_double_click = [[hyprctl dispatch 'hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" })']],
-			},
-		},
-	})
-
-	if hl.plugin and hl.plugin.hyprbars then
-		pcall(hl.plugin.hyprbars.add_button, {
-			bg_color = c.red,
-			size = 14,
-			icon = "", -- paste your Nerd Font glyph back here
-			action = [[hyprctl dispatch 'hl.dsp.window.close()']],
-		})
-		pcall(hl.plugin.hyprbars.add_button, {
-			bg_color = c.yellow,
-			size = 14,
-			icon = "", -- and here
-			action = [[hyprctl dispatch 'hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" })']],
-		})
-	end
-end
-
-hl.on("config.reloaded", configure_plugins)
+-- local function configure_plugins()
+-- 	pcall(hl.config, {
+-- 		plugin = {
+-- 			hyprexpo = {
+-- 				workspace_method = "center",
+-- 				columns = 3,
+-- 				skip_empty = false,
+-- 			},
+-- 			hyprbars = {
+-- 				bar_height = 25,
+-- 				bar_color = c.surface_container,
+-- 				bar_buttons_alignment = "left",
+-- 				bar_part_of_window = true,
+-- 				bar_precedence_over_border = false,
+-- 				col = { text = c.primary_fixed },
+-- 				bar_title_enabled = true,
+-- 				bar_text_font = "CodeNewRoman Nerd Font Propo",
+-- 				bar_blur = true,
+-- 				on_double_click = [[hyprctl dispatch 'hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" })']],
+-- 			},
+-- 		},
+-- 	})
+--
+-- 	if hl.plugin and hl.plugin.hyprbars then
+-- 		pcall(hl.plugin.hyprbars.add_button, {
+-- 			bg_color = c.red,
+-- 			size = 14,
+-- 			icon = "", -- paste your Nerd Font glyph back here
+-- 			action = [[hyprctl dispatch 'hl.dsp.window.close()']],
+-- 		})
+-- 		pcall(hl.plugin.hyprbars.add_button, {
+-- 			bg_color = c.yellow,
+-- 			size = 14,
+-- 			icon = "", -- and here
+-- 			action = [[hyprctl dispatch 'hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" })']],
+-- 		})
+-- 	end
+-- end
+--
+-- hl.on("config.reloaded", configure_plugins)

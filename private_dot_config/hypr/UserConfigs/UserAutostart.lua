@@ -11,7 +11,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd(programs.terminal, { workspace = "6 silent" })
 
 	hl.exec_cmd("systemctl --user start hyprpolkitagent")
-	hl.exec_cmd("hyprpm reload -n")
+	-- hl.exec_cmd("hyprpm reload -n")
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("syncthing --no-browser")
 	hl.exec_cmd("syncthingtray --single-instance --wait") -- start syncthing tray
