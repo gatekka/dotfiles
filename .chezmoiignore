@@ -28,6 +28,14 @@ setup.sh
 .config/sketchybar
 {{- end }}
 
+{{- if eq (dig "osRelease" "id" "" .chezmoi) "nixos" }}
+# Ignore if running NixOS
+.config/mise
+.local/bin/mise
+.chezmoiscripts/mise-install-packages.sh
+.chezmoiscripts/set-zsh-as-default-shell.sh
+{{- end }}
+
 {{- if eq .chezmoi.os "darwin" }}
 # Ignore on macos
 .config/mpv
