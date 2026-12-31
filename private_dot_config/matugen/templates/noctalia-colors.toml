@@ -1,0 +1,4 @@
+[bar.default]
+color = "{{colors.primary_fixed.default.hex}}"
+capsule_fill = "{{colors.background.default.hex}}"
+icon_color = "{{colors.primary_fixed.default.hex}}"

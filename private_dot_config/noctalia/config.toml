@@ -1,0 +1,19 @@
+[theme]
+source = "custom"
+custom_palette = "Matugen"
+
+[bar.default]
+background_opacity = 0.5
+radius_top_left = 0
+radius_top_right = 0
+radius_bottom_left = 10
+radius_bottom_right = 10
+font_family = "CodeNewRoman Nerd Font Propo"
+capsule = true
+capsule_fill = "error" # Use "surface" if your palette omits the "background" alias
+capsule_opacity = 0.6
+capsule_radius = 6.0
+shadow = true
+
+[shell.shadow]
+alpha = 0.6

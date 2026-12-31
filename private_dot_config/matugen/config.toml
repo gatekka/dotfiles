@@ -1,9 +1,12 @@
 [config]
 
+# [config.wallpaper]
+# set = true
+# command = "awww"
+# arguments = ["img", "--transition-type", "fade", "--transition-fps", "60"]
+
 [config.wallpaper]
-set = true
-command = "awww"
-arguments = ["img", "--transition-type", "fade", "--transition-fps", "60"]
+command = "awww img --transition-type fade --transition-fps 60 {{ image }}"
 
 [templates.waybar]
 input_path = './templates/waybar.css'
@@ -32,6 +35,15 @@ output_path = '~/.config/starship.toml'
 [templates.wlogout]
 input_path = './templates/waybar.css'
 output_path = '~/.config/wlogout/matugen-colors.css'
+
+[templates.noctalia]
+input_path = "./templates/noctalia.json"
+output_path = "~/.config/noctalia/palettes/Matugen.json"
+post_hook = "noctalia msg color-scheme-set custom Matugen"
+
+[templates.noctalia_colors]
+input_path = './templates/noctalia-colors.toml'
+output_path = '~/.config/noctalia/matugen-colors.toml'
 
 # [templates.obsidian]
 # input_path = './templates/obsidian-matugen-colors.css'

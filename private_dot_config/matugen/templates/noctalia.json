@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "dark": {
+    "primary": "{{colors.primary.dark.hex}}",
+    "on_primary": "{{colors.on_primary.dark.hex}}",
+    "secondary": "{{colors.secondary.dark.hex}}",
+    "on_secondary": "{{colors.on_secondary.dark.hex}}",
+    "tertiary": "{{colors.tertiary.dark.hex}}",
+    "on_tertiary": "{{colors.on_tertiary.dark.hex}}",
+    "error": "{{colors.error.dark.hex}}",
+    "on_error": "{{colors.on_error.dark.hex}}",
+    "surface": "{{colors.surface_variant.dark.hex}}",
+    "on_surface": "{{colors.on_surface.dark.hex}}",
+    "surface_container": "{{colors.surface_container.dark.hex}}",
+    "on_surface_variant": "{{colors.on_surface_variant.dark.hex}}",
+    "outline_variant": "{{colors.outline_variant.dark.hex}}",
+    "hover": "{{colors.primary.dark.hex}}",
+    "on_hover": "{{colors.on_primary.dark.hex}}",
+    "terminal": {
+      "normal": {
+        "black": "{{colors.surface_container.dark.hex}}",
+        "red": "{{colors.red.dark.hex}}",
+        "green": "{{colors.green.dark.hex}}",
+        "yellow": "{{colors.yellow.dark.hex}}",
+        "blue": "{{colors.blue.dark.hex}}",
+        "magenta": "{{colors.magenta.dark.hex}}",
+        "cyan": "{{colors.cyan.dark.hex}}",
+        "white": "{{colors.on_surface.dark.hex}}"
+      },
+      "bright": {
+        "black": "{{colors.outline_variant.dark.hex}}",
+        "red": "{{colors.red.dark.hex | lighten: 8.0}}",
+        "green": "{{colors.green.dark.hex | lighten: 8.0}}",
+        "yellow": "{{colors.yellow.dark.hex | lighten: 8.0}}",
+        "blue": "{{colors.blue.dark.hex | lighten: 8.0}}",
+        "magenta": "{{colors.magenta.dark.hex | lighten: 8.0}}",
+        "cyan": "{{colors.cyan.dark.hex | lighten: 8.0}}",
+        "white": "{{colors.on_surface.dark.hex | lighten: 6.0}}"
+      },
+      "foreground": "{{colors.on_surface.dark.hex}}",
+      "background": "{{colors.surface.dark.hex}}",
+      "selection_fg": "{{colors.surface.dark.hex}}",
+      "selection_bg": "{{colors.on_surface.dark.hex}}",
+      "cursor_text": "{{colors.surface.dark.hex}}",
+      "cursor": "{{colors.on_surface.dark.hex}}"
+    }
+  },
+  "light": {
+    "primary": "{{colors.primary.light.hex}}",
+    "on_primary": "{{colors.on_primary.light.hex}}",
+    "secondary": "{{colors.secondary.light.hex}}",
+    "on_secondary": "{{colors.on_secondary.light.hex}}",
+    "tertiary": "{{colors.tertiary.light.hex}}",
+    "on_tertiary": "{{colors.on_tertiary.light.hex}}",
+    "error": "{{colors.error.light.hex}}",
+    "on_error": "{{colors.on_error.light.hex}}",
+    "surface": "{{colors.surface.light.hex}}",
+    "on_surface": "{{colors.on_surface.light.hex}}",
+    "surface_container": "{{colors.surface_container.light.hex}}",
+    "on_surface_variant": "{{colors.on_surface_variant.light.hex}}",
+    "outline_variant": "{{colors.outline_variant.light.hex}}",
+    "hover": "{{colors.primary.light.hex}}",
+    "on_hover": "{{colors.on_primary.light.hex}}",
+    "terminal": {
+      "normal": {
+        "black": "{{colors.on_surface.light.hex}}",
+        "red": "{{colors.red.light.hex}}",
+        "green": "{{colors.green.light.hex}}",
+        "yellow": "{{colors.yellow.light.hex}}",
+        "blue": "{{colors.blue.light.hex}}",
+        "magenta": "{{colors.magenta.light.hex}}",
+        "cyan": "{{colors.cyan.light.hex}}",
+        "white": "{{colors.outline.light.hex}}"
+      },
+      "bright": {
+        "black": "{{colors.on_surface_variant.light.hex}}",
+        "red": "{{colors.red.light.hex | lighten: 7.0}}",
+        "green": "{{colors.green.light.hex | lighten: 7.0}}",
+        "yellow": "{{colors.yellow.light.hex | lighten: 7.0}}",
+        "blue": "{{colors.blue.light.hex | lighten: 7.0}}",
+        "magenta": "{{colors.magenta.light.hex | lighten: 7.0}}",
+        "cyan": "{{colors.cyan.light.hex | lighten: 7.0}}",
+        "white": "{{colors.on_surface.light.hex}}"
+      },
+      "foreground": "{{colors.on_surface.light.hex}}",
+      "background": "{{colors.surface.light.hex}}",
+      "selection_fg": "{{colors.on_primary.light.hex}}",
+      "selection_bg": "{{colors.primary.light.hex}}",
+      "cursor_text": "{{colors.surface.light.hex}}",
+      "cursor": "{{colors.on_surface.light.hex}}"
+    }
+  }
+}
