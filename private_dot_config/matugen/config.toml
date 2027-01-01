@@ -5,8 +5,8 @@
 # command = "awww"
 # arguments = ["img", "--transition-type", "fade", "--transition-fps", "60"]
 
-[config.wallpaper]
-command = "awww img --transition-type fade --transition-fps 60 {{ image }}"
+# [config.wallpaper]
+# command = "awww img --transition-type fade --transition-fps 60 {{ image }}"
 
 [templates.waybar]
 input_path = './templates/waybar.css'

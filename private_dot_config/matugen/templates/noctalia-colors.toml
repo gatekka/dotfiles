@@ -2,3 +2,8 @@
 color = "{{colors.primary_fixed.default.hex}}"
 capsule_fill = "{{colors.background.default.hex}}"
 icon_color = "{{colors.primary_fixed.default.hex}}"
+
+[widget.audio_visualizer]
+color_1 = "{{colors.primary_fixed.default.hex}}"
+color_2 = "{{colors.primary_fixed.default.hex}}"
+
