@@ -7,3 +7,6 @@ icon_color = "{{colors.primary_fixed.default.hex}}"
 color_1 = "{{colors.primary_fixed.default.hex}}"
 color_2 = "{{colors.primary_fixed.default.hex}}"
 
+[widget.bar_2]
+active_color = "{{colors.primary_fixed.default.hex}}"
+color = "{{colors.primary_fixed.default.hex}}"

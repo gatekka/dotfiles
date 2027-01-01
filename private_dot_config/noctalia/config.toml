@@ -3,10 +3,25 @@ source = "custom"
 custom_palette = "Matugen"
 
 [control_center]
-width = 1100
+width = 800
+
+[control_center.media]
+show_visualizer = false
+
+[dock]
+auto_hide = true
+enabled = true
+reserve_space = false
 
 [hooks]
 wallpaper_changed = "matugen image $NOCTALIA_WALLPAPER_PATH --source-color-index 0"
+
+[hot_corners]
+delay_ms = 300
+enabled = true
+
+    [hot_corners.top_left]
+    action = "control_center"
 
 [bar.default]
 background_opacity = 0.5
@@ -24,8 +39,20 @@ shadow = true
 margin_ends = 0
 padding = 2
 center = [ "workspaces" ]
-start = [ "wallpaper", "cpu", "ram", "temp", "audio_visualizer" ]
-end = [ "volume", "weather", "clock", "session" ]
+end = [ "volume", "tray", "clock", "group:g1" ]
+start = [ "weather", "cpu", "temp", "ram", "audio_visualizer", "bar_2" ]
+
+    [[bar.default.capsule_group]]
+    accordion = true
+    accordion_direction = "start"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "session", "wallpaper", "bar_3", "Widget_Editor" ]
+    opacity = 1.0
+    padding = 12.0
+    radius = 6.0
 
 [shell.shadow]
 alpha = 0.6
@@ -41,14 +68,60 @@ format = " {:%a %m/%d |  %I:%M %p}"
 
 [widget.audio_visualizer]
 mirrored = false
+capsule_border_width = 0.0
+capsule_padding = 4
+show_when_idle = true
+
+    [widget.audio_visualizer.actions]
+    left = "panel-toggle control-center media"
 
 [widget.workspaces]
 active_pill_size = 1.0
+anchor = true
 capsule_radius = 10
 font_scale = 0.9299999999999999
 scale = 0.75
 separator = " "
 show_labels = false
 
+    [widget.workspaces.actions]
+    scroll_down = "workspace-switch prev"
+    scroll_up = "workspace-switch next"
+
 [wallpaper]
 transition = [ "pixel" ]
+
+[lockscreen]
+fingerprint = false
+tint_intensity = 0.14999999664723873
+transition = [ "melt" ]
+transition_duration = 400
+
+[plugins]
+auto_update = "official"
+enabled = [ "noctalia/lyrics", "remo/noctes" ]
+
+[plugin_settings."remo/noctes"]
+panel_open_near_click = true
+panel_placement = "attached"
+
+[plugin_settings."noctalia/wallpaper_depth"]
+feather = 2
+manager_open_near_click = true
+threshold = 5
+
+[widget.bar_2]
+auto_size = true
+hide_when_idle = true
+hide_when_loading = true
+show_glyph = false
+type = "noctalia/lyrics:bar"
+
+[widget.bar_3]
+type = "remo/noctes:bar"
+
+[widget.Widget_Editor]
+type = "custom_button"
+
+    [widget.Widget_Editor.actions]
+    left = "desktop-widgets-toggle-edit"
