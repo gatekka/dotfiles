@@ -109,7 +109,16 @@ hl.bind(mod .. " + I", hl.dsp.focus({ workspace = "m+1" }))
 
 -- Workspaces via hyprsplit
 for i = 1, 5 do
-	hl.bind(mod .. " + " .. i, hs.dsp.focus({ workspace = i }), { description = "Switch workspace" })
+	-- Do nothing if already on the target workspace
+	hl.bind(mod .. " + " .. i, function()
+		local target = tonumber(hs.get_workspace_string(tostring(i)))
+		local active = hl.get_active_monitor().active_workspace
+		if active and active.id == target then
+			return
+		end
+		hs.dsp.focus({ workspace = i })()
+	end, { description = "Switch workspace" })
+
 	hl.bind(
 		mod .. " + SHIFT + " .. i,
 		hs.dsp.window.move({ workspace = i, follow = false }),
