@@ -21,3 +21,9 @@ hl.monitor({
 	position = "2560x180",
 	scale = 1,
 })
+
+hl.config({
+	render = {
+		cm_auto_hdr = 0,
+	},
+})
