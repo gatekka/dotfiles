@@ -2,6 +2,12 @@
 source = "custom"
 custom_palette = "Matugen"
 
+[control_center]
+width = 1100
+
+[hooks]
+wallpaper_changed = "matugen image $NOCTALIA_WALLPAPER_PATH --source-color-index 0"
+
 [bar.default]
 background_opacity = 0.5
 radius_top_left = 0
@@ -13,7 +19,36 @@ capsule = true
 capsule_fill = "error" # Use "surface" if your palette omits the "background" alias
 capsule_opacity = 0.6
 capsule_radius = 6.0
+capsule_padding = 12.0
 shadow = true
+margin_ends = 0
+padding = 2
+center = [ "workspaces" ]
+start = [ "wallpaper", "cpu", "ram", "temp", "audio_visualizer" ]
+end = [ "volume", "weather", "clock", "session" ]
 
 [shell.shadow]
 alpha = 0.6
+
+[location]
+auto_locate = true
+
+[weather]
+unit = "imperial"
+
+[widget.clock]
+format = " {:%a %m/%d |  %I:%M %p}"
+
+[widget.audio_visualizer]
+mirrored = false
+
+[widget.workspaces]
+active_pill_size = 1.0
+capsule_radius = 10
+font_scale = 0.9299999999999999
+scale = 0.75
+separator = " "
+show_labels = false
+
+[wallpaper]
+transition = [ "pixel" ]
