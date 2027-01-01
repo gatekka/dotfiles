@@ -5,6 +5,8 @@ setup.sh
 .config/matugen/matugen-colors.json
 .config/wlogout/matugen-colors.css
 .config/wlogout/icons-hover/
+.config/noctalia/matugen-colors.toml
+.config/noctalia/palettes/Matugen.json
 
 {{- if not .includeHyprlandFiles }}
 # Ignore Hyprland dotfiles if user said no
