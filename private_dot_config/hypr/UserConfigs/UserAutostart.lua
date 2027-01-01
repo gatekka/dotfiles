@@ -20,7 +20,7 @@ hl.on("hyprland.start", function()
   app("hypridle")
   app("syncthing --no-browser")
   app("syncthingtray --single-instance --wait") -- start syncthing tray
-  app("swaync")
+  -- app("swaync")
   app("awww-daemon")
   -- app("waybar")
   app("noctalia")

@@ -112,7 +112,7 @@ hl.workspace_rule({ workspace = "w[tv1]s[true]", gaps_out = 62.5, gaps_in = 0 })
 hl.workspace_rule({ workspace = "f[1]", gaps_out = 0, gaps_in = 0 }) -- when fullscreened
 
 hl.workspace_rule({ workspace = "s[true]", layout = "scrolling" }) -- special workspaces
-hl.workspace_rule({ workspace = "1", layout = "scrolling" }) -- workspace 1
+hl.workspace_rule({ workspace = "6", layout = "scrolling" }) -- workspace 1
 
 -- Bind workspaces to monitors (was commented out)
 -- hl.workspace_rule({ workspace = "1", monitor = "DP-3" })  -- ...and so on for 2-5

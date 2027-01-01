@@ -103,6 +103,10 @@ for key, v in pairs(resize) do
 	)
 end
 
+-- Previous / next workspace on the current monitor
+hl.bind(mod .. " + U", hl.dsp.focus({ workspace = "m-1" }))
+hl.bind(mod .. " + I", hl.dsp.focus({ workspace = "m+1" }))
+
 -- Workspaces via hyprsplit
 for i = 1, 5 do
 	hl.bind(mod .. " + " .. i, hs.dsp.focus({ workspace = i }), { description = "Switch workspace" })

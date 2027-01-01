@@ -5,6 +5,6 @@
 -- Set programs that you use
 return {
 	terminal = "ghostty --gtk-single-instance=true",
-	fileManager = "nemo",
+	fileManager = "dolphin",
 	menu = "vicinae open",
 }
